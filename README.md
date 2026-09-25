@@ -2,6 +2,9 @@
 [![AI-Assisted](https://img.shields.io/badge/AI--assisted-Claude%20Code-blueviolet?logo=anthropic&logoColor=white)](./AI_DISCLOSURE.md)
 
 
+> [!WARNING]
+> **This repository is archived and the `xlsform2lstsv` npm package is deprecated.** The converter now lives in [`@correlaid/formtransform`](https://github.com/CorrelAid/formtransform) as the `xlsform2lstsv` pipeline. Use `formtransform xlsform2lstsv survey.xlsx -o survey.tsv` instead.
+
 # xlsform2lstsv
 
 Convert XLSForm surveys to LimeSurvey TSV format. 
